@@ -160,7 +160,6 @@ class AppUninstaller: ObservableObject {
             "com.apple.systempreferences",
             "com.apple.systemsettings",
             // Pulse itself
-            "com.kin0kaze.Pulse",
             "com.nousresearch.Pulse",
         ]
     }
