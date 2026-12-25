@@ -2,8 +2,7 @@
 
 > Safe cleanup and machine audit for macOS developers
 
-[![CI](https://github.com/kin0kaze23/pulse/actions/workflows/ci.yml/badge.svg)](https://github.com/kin0kaze23/pulse/actions/workflows/ci.yml)
-[![Release](https://github.com/kin0kaze23/pulse/actions/workflows/release-cli.yml/badge.svg)](https://github.com/kin0kaze23/pulse/actions/workflows/release-cli.yml)
+![Status: archived](https://img.shields.io/badge/status-archived-lightgrey)
 ![macOS](https://img.shields.io/badge/macOS-14.0+-black?logo=apple)
 ![Swift](https://img.shields.io/badge/Swift-6.0-orange?logo=swift)
 ![License](https://img.shields.io/badge/License-MIT-blue)
@@ -12,8 +11,8 @@ Pulse helps macOS developers **safely reclaim disk space** from developer junk a
 
 Unlike broad "Mac cleaner" tools, Pulse is **narrow, transparent, and automation-first**. Every operation is preview-first, uses typed actions, and produces stable JSON for scripting.
 
-> **Alpha / pre-release**
-> Pulse is currently in controlled external alpha. Review `--dry-run` output before applying cleanup, and make sure you have a current backup the first time you use destructive commands.
+> **Status: archived**
+> Kept as a reference snapshot; no longer actively maintained. Review `--dry-run` output before applying cleanup, and make sure you have a current backup the first time you use destructive commands.
 
 ---
 
@@ -21,12 +20,7 @@ Unlike broad "Mac cleaner" tools, Pulse is **narrow, transparent, and automation
 
 ### Install
 
-```bash
-brew tap kin0kaze23/pulse
-brew install pulse
-```
-
-Or install via script:
+Download a release from [Releases](https://github.com/kin0kaze23/pulse/releases), or install via script:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/kin0kaze23/pulse/main/scripts/install.sh | bash
